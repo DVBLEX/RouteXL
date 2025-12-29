@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+
+# Android
+local.properties
+
+# Secrets
+composeApp/secrets.properties
+
+# Kotlin
+*.class
+
+# macOS
+.DS_Store
+
+# iOS
+iosApp/Pods/
+*.xcworkspace
+xcuserdata/
+
+# Other
+*.log
